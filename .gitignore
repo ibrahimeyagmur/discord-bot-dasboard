@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+server/node_modules
+client/node_modules
+
+# Environment files (contains secrets)
+.env
+server/.env
+client/.env
+
+# Database
+croxydb.json
+server/croxydb
+client/croxydb
+
+# Lock files
+package-lock.json
+server/package-lock.json
+client/package-lock.json
+
+# Build
+dist/
+
+# Logs
+*.log
+
+# OS
+.DS_Store

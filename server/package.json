@@ -1,0 +1,24 @@
+{
+  "name": "idev-discord-bot-server",
+  "version": "1.0.0",
+  "description": "IDev Discord Bot Panel Backend",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "croxydb": "^0.0.26",
+    "discord.js": "^14.14.1",
+    "express-session": "^1.17.3",
+    "passport": "^0.7.0",
+    "passport-discord": "^0.1.4",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
